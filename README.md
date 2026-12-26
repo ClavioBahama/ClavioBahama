@@ -78,13 +78,13 @@ São **21 repositórios públicos** por aqui. Este perfil é o meu **portfólio 
 
 ## 📊 GitHub Stats
 
-[![GitHub stats de ClavioBahama](https://github-readme-stats.vercel.app/api?username=ClavioBahama&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F)](https://github.com/ClavioBahama)
+[![GitHub stats de ClavioBahama](https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/stats.svg)](https://github.com/ClavioBahama)
 
 <br/><br/>
 
 ## 🗣️ Top Languages
 
-[![Linguagens mais usadas por ClavioBahama](https://github-readme-stats.vercel.app/api/top-langs/?username=ClavioBahama&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=22D3EE&text_color=C4B5FD&bg_color=0D0B1F)](https://github.com/ClavioBahama)
+[![Linguagens mais usadas por ClavioBahama](https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/top-langs.svg)](https://github.com/ClavioBahama)
 
 <br/><br/>
 
@@ -96,7 +96,7 @@ São **21 repositórios públicos** por aqui. Este perfil é o meu **portfólio 
 
 ## 📈 Activity Graph
 
-[![Gráfico de atividade de ClavioBahama](https://github-readme-activity-graph.vercel.app/graph?username=ClavioBahama&theme=react-dark&bg_color=0D0B1F&color=22D3EE&line=22D3EE&point=A78BFA&area=true&hide_border=true&custom_title=Atividade%20do%20Clavio)](https://github.com/ClavioBahama)
+[![Gráfico de atividade de ClavioBahama](https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/activity.svg)](https://github.com/ClavioBahama)
 
 </div>
 
@@ -138,17 +138,17 @@ São **21 repositórios públicos** por aqui. Este perfil é o meu **portfólio 
 
 <br/><br/>
 
-<a href="https://github.com/ClavioBahama/freelamz"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=freelamz&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F&v=2" alt="FreelaMZ" /></a>
-<a href="https://github.com/ClavioBahama/Bahamaflix"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=Bahamaflix&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="Bahamaflix" /></a>
+<a href="https://github.com/ClavioBahama/freelamz"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/freelamz.svg" alt="FreelaMZ" /></a>
+<a href="https://github.com/ClavioBahama/Bahamaflix"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/bahamaflix.svg" alt="Bahamaflix" /></a>
 
 <br/>
 
-<a href="https://github.com/ClavioBahama/bahama-solution-ecommerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=bahama-solution-ecommerce&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="bahama-solution-ecommerce" /></a>
-<a href="https://github.com/ClavioBahama/saudesexual"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=saudesexual&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="saudesexual" /></a>
+<a href="https://github.com/ClavioBahama/bahama-solution-ecommerce"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/bahama-solution-ecommerce.svg" alt="bahama-solution-ecommerce" /></a>
+<a href="https://github.com/ClavioBahama/saudesexual"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/saudesexual.svg" alt="saudesexual" /></a>
 
 <br/>
 
-<a href="https://github.com/ClavioBahama/Cadastro"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=Cadastro&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="Cadastro" /></a>
+<a href="https://github.com/ClavioBahama/Cadastro"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/cadastro.svg" alt="Cadastro" /></a>
 
 <br/><br/>
 
@@ -156,12 +156,12 @@ São **21 repositórios públicos** por aqui. Este perfil é o meu **portfólio 
 
 <br/><br/>
 
-<a href="https://github.com/ClavioBahama/BahamaStudio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=BahamaStudio&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="BahamaStudio" /></a>
-<a href="https://github.com/ClavioBahama/PTP_CSharp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=PTP_CSharp&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="PTP_CSharp" /></a>
+<a href="https://github.com/ClavioBahama/BahamaStudio"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/bahamastudio.svg" alt="BahamaStudio" /></a>
+<a href="https://github.com/ClavioBahama/PTP_CSharp"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/ptp_csharp.svg" alt="PTP_CSharp" /></a>
 
 <br/>
 
-<a href="https://github.com/ClavioBahama/PHP_Consumo_API"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=PHP_Consumo_API&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="PHP_Consumo_API" /></a>
+<a href="https://github.com/ClavioBahama/PHP_Consumo_API"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/php_consumo_api.svg" alt="PHP_Consumo_API" /></a>
 
 <br/><br/>
 
@@ -169,17 +169,17 @@ São **21 repositórios públicos** por aqui. Este perfil é o meu **portfólio 
 
 <br/><br/>
 
-<a href="https://github.com/ClavioBahama/Aprender-A-Programar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=Aprender-A-Programar&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="Aprender-A-Programar" /></a>
-<a href="https://github.com/ClavioBahama/Bravura"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=Bravura&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="Bravura" /></a>
+<a href="https://github.com/ClavioBahama/Aprender-A-Programar"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/aprender-a-programar.svg" alt="Aprender-A-Programar" /></a>
+<a href="https://github.com/ClavioBahama/Bravura"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/bravura.svg" alt="Bravura" /></a>
 
 <br/>
 
-<a href="https://github.com/ClavioBahama/portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=portfolio&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="portfolio" /></a>
-<a href="https://github.com/ClavioBahama/port-f-lio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=port-f-lio&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="port-f-lio" /></a>
+<a href="https://github.com/ClavioBahama/portfolio"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/portfolio.svg" alt="portfolio" /></a>
+<a href="https://github.com/ClavioBahama/port-f-lio"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/port-f-lio.svg" alt="port-f-lio" /></a>
 
 <br/>
 
-<a href="https://github.com/ClavioBahama/lelio_chemane"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ClavioBahama&repo=lelio_chemane&theme=radical&show_icons=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=C4B5FD&bg_color=0D0B1F" alt="lelio_chemane" /></a>
+<a href="https://github.com/ClavioBahama/lelio_chemane"><img src="https://raw.githubusercontent.com/ClavioBahama/ClavioBahama/main/assets/cards/lelio_chemane.svg" alt="lelio_chemane" /></a>
 
 <br/><br/>
 
